@@ -45,48 +45,7 @@ Currently expanding my knowledge of robotic perception and intelligent autonomou
 
 ---
 
-<!-- PROJECTS -->
 
-## `02` / Featured Projects
-
-### 👁️ Aman — AI Remote Examination Proctoring
-
-**An academic prototype for intelligent remote exam monitoring.**
-
-A multi-model AI system designed to analyze examination sessions through computer vision and audio processing.
-
-**Technologies & components:**
-- Python, OpenCV, PyQt6
-- FaceNet & MTCNN — facial recognition and detection
-- YOLOv5 — object detection
-- Dlib — gaze and head-pose analysis
-- YAMNet — audio event classification
-- MySQL — database management
-
-**Focus:** Multi-model integration, visual monitoring, behavioral signal analysis and real-time AI applications.
-
-[Explore Repository](YOUR_AMAN_REPOSITORY_URL)
-
----
-
-### 🧩 TalentGrid — AI-Powered Recruitment Platform
-
-**Intelligent CV analysis and candidate retrieval.**
-
-An AI-powered platform designed to help recruiters analyze resumes and discover relevant candidates.
-
-**Technologies:**
-- FastAPI & PostgreSQL
-- React
-- Mistral OCR & Gemini
-- BM25 & ChromaDB
-- Cohere Reranking
-
-**Focus:** Document intelligence, information extraction, semantic retrieval and AI application architecture.
-
-[Explore TalentGrid](https://github.com/baya0/TalentGrid)
-
----
 
 <!-- TECH STACK -->
 
@@ -113,31 +72,6 @@ An AI-powered platform designed to help recruiters analyze resumes and discover 
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=cpp,linux,ubuntu,docker,git,github,fastapi,postgres,flutter&theme=dark"/>
 </p>
-
----
-
-<!-- CURRENT FOCUS -->
-
-## `04` / Current Exploration
-
-```text
-COMPUTER VISION
- ├── Image Processing
- ├── Object Detection & Tracking
- ├── Deep Learning
- └── Visual Perception
-
-ROBOTICS
- ├── C++ & ROS 2
- ├── Robot Architecture
- ├── Perception Pipelines
- └── Autonomous Systems
-
-AI ENGINEERING
- ├── Model Integration
- ├── Retrieval-Augmented Generation
- └── Intelligent Applications
-```
 
 ---
 
