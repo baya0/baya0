@@ -161,7 +161,14 @@ AI ENGINEERING
 ## `06` / Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/baya0/baya0/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/baya0/baya0/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/baya0/baya0/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/baya0/baya0/output/github-snake.svg"
+      alt="Contribution animation" width="100%"/>
+  </picture>
 </p>
 
 ---
