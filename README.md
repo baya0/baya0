@@ -4,7 +4,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A18,50:005347,100:00C9A7&height=220&section=header&text=BAYAN%20ABO%20RAZMEH&fontSize=38&fontColor=E8FFF8&fontAlignY=38&desc=COMPUTER%20VISION%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20ROBOTICS&descSize=13&descAlignY=60&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A18,50:005347,100:00C9A7&height=220&section=header&text=BAYAN%20ABO%20RAZMEH&fontSize=38&fontColor=E8FFF8&fontAlignY=38&desc=COMPUTER%20VISION%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C&descSize=13&descAlignY=60&animation=fadeIn" />
 </p>
 
 <h3 align="center">
