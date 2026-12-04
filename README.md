@@ -67,11 +67,6 @@ Currently expanding my knowledge of robotic perception and intelligent autonomou
   <img src="https://img.shields.io/badge/Deep_Learning-005347?style=flat-square"/>
 </p>
 
-<p align="center">
-  <b>ROBOTICS & DEVELOPMENT</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=cpp,linux,ubuntu,docker,git,github,fastapi,postgres,flutter&theme=dark"/>
-</p>
 
 ---
 
